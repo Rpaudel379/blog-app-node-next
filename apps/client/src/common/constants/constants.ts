@@ -1,0 +1,11 @@
+export const CONSTANTS = {
+  COMMON: {
+    EMPTY_TEXT: "",
+  },
+  AUTH: {},
+  BLOG: {
+    TITLE_LENGTH_THUMBNAIL: 100,
+    DESCRIPTION_LENGTH_THUMBNAIL: 250,
+  },
+  DASHBOARD: {},
+};

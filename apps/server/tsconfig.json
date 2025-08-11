@@ -1,0 +1,25 @@
+{
+  "extends": "@repo/typescript-config/base.json",
+  "compilerOptions": {
+    "target": "ES2020" /* Set the JavaScript language version for emitted JavaScript and include compatible library declarations. */,
+    "lib": ["ES2015"],
+    "rootDir": "./" /* Specify the root folder within your source files. */,
+    // "moduleResolution": "node10",                     /* Specify how TypeScript looks up a file from a given module specifier. */
+    "baseUrl": "./" /* Specify the base directory to resolve non-relative module names. */,
+    "paths": {
+      "@/*": ["./src/*"],
+      "@modules/*": ["./src/modules/*"],
+      "@blog/*": ["./src/modules/blog/*"],
+      "@image/*": ["./src/modules/common/image/*"],
+      "@common/*": ["./src/common/*"],
+      "@assets/*": ["./src/common/assets/*"],
+      "@utils/*": ["./src/common/utils/*"],
+      "@middlewares/*": ["./src/common/middlewares/*"],
+      "@services/*": ["src/common/lib/*"]
+    },
+    "outDir": "./dist",
+    "removeComments": true /* Disable emitting comments. */
+  },
+  "exclude": ["node_modules"],
+  "include": ["src"]
+}
